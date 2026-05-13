@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F5F1EB;
+    color: #1A1A1A;
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .rule {
+    @apply border-t border-rule;
+  }
+
+  .label {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-ink/60;
+  }
+}
